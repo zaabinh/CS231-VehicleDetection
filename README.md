@@ -1,5 +1,11 @@
 # Vehicle Detection Benchmark
 
+## Project links
+
+- [Detection Benchmark](https://huggingface.co/spaces/zaabinh/vehicle-detection-benchmark)
+
+The page was reachable over public HTTP on 17 December 2026. End-to-end inference and parity with the current repository revision have not been verified.
+
 A comparative computer vision study of classical and deep learning object detectors for identifying vehicles in traffic surveillance images.
 
 **Best reported result:** 95.38% mAP@0.50 · 76.19% mAP@0.50:0.95 (YOLOv8)
